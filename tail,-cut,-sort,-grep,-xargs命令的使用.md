@@ -25,7 +25,6 @@ cut(选项)(参数)
 
  
 选项
-复制代码
 
 -b：仅显示行中指定直接范围的内容；
 
@@ -44,24 +43,16 @@ cut(选项)(参数)
 --help：显示指令的帮助信息；
 
 --version：显示指令的版本信息。
-
-复制代码
-
  
 
 参数
 
- 
-
 文件：指定要进行内容过滤的文件。
 
- 
 
- 
 实例
 
 1.例如有一个学生报表信息，包含No、Name、Mark、Percent：
-复制代码
 
 cat test.txt
 
@@ -70,12 +61,9 @@ No Name Mark Percent
 02 jack 71 87
 03 alex 68 98
 
-复制代码
-
  
 
 使用 -f 选项提取指定字段：
-复制代码
 
 cut -f 1 test.txt
 结果：
@@ -84,22 +72,15 @@ No
 02
 03
 
-复制代码
-复制代码
-
 cut -f2,3 test.txt
 结果：
 Name Mark
 tom 69
 jack 71
 alex 68
-
-复制代码
-
  
 
 --complement 选项提取指定字段之外的列（打印除了第二列之外的列）：
-复制代码
 
 cut -f2 --complement test.txt
 结果：
@@ -107,3 +88,37 @@ No Mark Percent
 01 69 91
 02 71 87
 03 68 98
+
+# sort命令将文件的每一行作为一个单位，相互比较，比较原则是从首字符向后，依次按ASCII码值进行比较，最后将他们按升序输出。
+具体见https://www.cnblogs.com/zhangsubai/p/6861697.html
+
+head  [参数]   【文件】
+
+命令功能
+
+head用来显示档案的开头至标准输出当中，默认head命令打印其相应文件的开头10行。
+
+命令参数
+
+-q    隐藏文件名
+
+-v    显示文件名
+
+-c   显示字节数
+
+-n 显示的行数
+
+使用实例
+
+显示文件的前100个字节
+
+
+head -c -100  filename 显示除了最后n个字节以外的其他内容
+
+head -n 5   filename   显示文档中的前5行
+
+head -n -5 filename   显示文件除了最后n行以外的其他内容
+
+# tr命令用法见https://www.cnblogs.com/wangkangluo1/archive/2012/05/31/2528059.html
+# grep命令用法见http://linux.51yip.com/search/grep
+# xargs命令用法见http://man.linuxde.net/xargs  or    https://blog.csdn.net/yangshangwei/article/details/52666202
