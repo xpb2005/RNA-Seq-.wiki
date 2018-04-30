@@ -16,4 +16,4 @@ wget http://www.ebi.ac.uk/arrayexpress/files/E-MTAB-5130/E-MTAB-5130.sdrf.txt
 # tail命令是将样本信息文件中的内容从第2行输出，然后通过cut命令获取第33行内容。xargs -i是用前面输出的内容替换字符串{}，由于第33行是文件下载地址，所以通过wget命令就可以将文件下载下来。
 # tail -n +2 E-MTAB-5130.sdrf.txt | cut -f 33 | xargs -i wget {}
 
-reference：https://github.com/shenmengyuan/RNA_seq_Biotrainee
+内容参考自：https://github.com/shenmengyuan/RNA_seq_Biotrainee
