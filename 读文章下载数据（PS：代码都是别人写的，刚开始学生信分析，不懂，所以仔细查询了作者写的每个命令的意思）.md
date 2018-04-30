@@ -1,8 +1,6 @@
 # 读文章拿到测序数据
 
-数据来自于发表在Nature commmunication上的一篇文章 “Temporal dynamics of gene expression and histone marks at the Arabidopsis shoot meristem during flowerin”。原文用RNA-Seq的方式研究在开花阶段，芽分生组织在不同时期的基因表达变化。
-
-实验设计： 4个时间段（0,1,2,3），分别有4个生物学重复，一共有16个样品。
+数据来自于“Temporal dynamics of gene expression and histone marks at the Arabidopsis shoot meristem during flowerin”。
 
 # 1. 创建一个文件夹，用来存放FASTQ文件（公司返回的原始数据）
 mkdir -p rna_practice/data/fastq
