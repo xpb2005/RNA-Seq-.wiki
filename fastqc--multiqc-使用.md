@@ -12,4 +12,4 @@ fastqc [-o output dir] [--(no)extract] [-f fastq|bam|sam] [-c contaminant file] 
 # fastqc -o /home/manager/rnaseq/output *.gz             # *.gz代表input文件夹中所有的gz压缩文件
 
 # 运行完fastqc后，结果文件都会保存在output文件夹中，可以切换到output文件夹中，输入
-# multiqc
+# multiqc .
